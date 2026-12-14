@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>YahSoul — Naheim Yusuf · Fashion Portfolio</title>
+<meta name="description" content="YahSoul by Naheim Yusuf. Handmade in LA. Project Runway Season 22 designer. SEEDS SS25, Quixotic capsule, Bugs Ushanka hats.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Archivo+Expanded:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ece7db; --bg2:#e2dbc9; --ink:#171913; --muted:#5c6053; --line:#1719132b;
+  --olive:#5f6a45; --olive-ink:#46502f; --rust:#93392b; --card:#f4f0e4; --bar:#ece7dbee;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#101208; --bg2:#171a10; --ink:#ece7db; --muted:#a9ad9b; --line:#ece7db2b;
+  --olive:#98a474; --olive-ink:#b7c292; --rust:#d0836f; --card:#191c11; --bar:#101208ee;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.5;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:2rem}
+:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bar);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1320px;margin:auto;display:flex;align-items:center;gap:1rem;padding:.55rem 1.1rem}
+.brand{font-family:"Pirata One",serif;font-size:1.65rem;letter-spacing:.02em;text-decoration:none;line-height:1;white-space:nowrap}
+.brand small{font-family:Archivo,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:block;margin-top:.15rem}
+nav.collections{display:flex;gap:.25rem;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav.collections a{text-decoration:none;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.65rem .7rem;white-space:nowrap;border-radius:999px}
+nav.collections a:hover{background:var(--bg2)}
+.top-cta{display:flex;gap:.4rem}
+.pill{text-decoration:none;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.62rem .95rem;border:1.5px solid var(--ink);border-radius:999px;white-space:nowrap}
+.pill.solid{background:var(--ink);color:var(--bg)}
+@media(max-width:900px){nav.collections{display:none} .top-cta .pill:not(.solid){display:none}}
+.hero{max-width:1320px;margin:auto;padding:1.2rem 1.1rem 0;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:stretch}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:2rem 0}
+.kicker{font-size:.75rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--olive-ink);margin:0 0 1rem}
+h1{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(4.2rem,11vw,9.5rem);line-height:.88;margin:0}
+.hero-sub{font-size:clamp(1.15rem,2.4vw,1.6rem);font-weight:600;margin:1.1rem 0 .4rem}
+.hero-tag{color:var(--muted);font-size:1.02rem;max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{text-decoration:none;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;padding:.85rem 1.3rem;border:1.5px solid var(--ink);border-radius:999px}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.hero-fig{position:relative;min-height:520px}
+.hero-fig img.main{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:4px}
+.hero-fig figcaption{position:absolute;left:.8rem;bottom:.8rem;max-width:calc(100% - 1.6rem);background:#101208d9;color:#ece7db;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.5rem .8rem;border-radius:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:1rem} .hero-copy{padding:.6rem 0 0} .hero-fig{min-height:0;aspect-ratio:4/5}}
+.index{max-width:1320px;margin:2.2rem auto 0;padding:0 1.1rem}
+.index-grid{display:grid;grid-template-columns:repeat(5,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.index a{text-decoration:none;padding:1rem .9rem 1.1rem;border-left:1px solid var(--line)}
+.index a:first-child{border-left:0;padding-left:0}
+.index .n{font-family:"Pirata One",serif;font-size:1.9rem;line-height:1;color:var(--olive-ink)}
+.index .t{display:block;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;margin:.35rem 0 .15rem}
+.index .d{color:var(--muted);font-size:.82rem}
+@media(max-width:860px){.index-grid{grid-template-columns:1fr 1fr} .index a{border-left:0;padding-left:0}}
+section.collection{max-width:1320px;margin:auto;padding:4.5rem 1.1rem 0;scroll-margin-top:76px}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:end;border-bottom:1.5px solid var(--ink);padding-bottom:1.1rem;margin-bottom:1.6rem}
+.sec-head .kicker{margin-bottom:.4rem}
+h2{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.95;margin:0}
+.sec-desc{color:var(--muted);max-width:38rem;margin:.7rem 0 0}
+.sec-meta{text-align:right;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.sec-meta b{display:block;font-family:"Pirata One",serif;font-weight:400;font-size:2rem;letter-spacing:0;color:var(--ink);text-transform:none}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 1.2rem} .card{min-width:0}
+.grid.dense{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1020px){.grid,.grid.dense{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr} .grid.dense{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem .7rem} .meta-top{flex-wrap:wrap;gap:.15rem .6rem} .meta h3{overflow-wrap:break-word} .sec-head{grid-template-columns:1fr} .sec-meta{text-align:left}}
+.card .ph{position:relative;display:block;width:100%;padding:0;border-radius:4px;overflow:hidden;background:var(--bg2)}
+.card .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;transition:transform .5s ease}
+.card.wide .ph img{aspect-ratio:4/5}
+@media(min-width:1021px){.card.wide{grid-column:span 2} .card.wide .ph img{aspect-ratio:16/10;object-position:center 30%}}
+.card .ph:hover img{transform:scale(1.03)}
+.badge{position:absolute;left:.65rem;top:.65rem;background:#101208d9;color:#ece7db;font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.42rem .7rem;border-radius:999px}
+.card.look .badge{font-family:"Pirata One",serif;font-size:1.15rem;letter-spacing:.04em;padding:.15rem .65rem}
+.meta{padding:.75rem .1rem 0}
+.meta-top{display:flex;justify-content:space-between;gap:.8rem;align-items:baseline}
+.meta h3{margin:0;font-size:1rem;font-weight:700;line-height:1.3}
+.meta time{color:var(--rust);font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.meta p{color:var(--muted);font-size:.9rem;margin:.35rem 0 .45rem}
+.credit-note{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--olive-ink);margin:.15rem 0 .5rem}
+.meta p.credit-note{color:var(--olive-ink);font-size:.76rem;margin:.1rem 0 .5rem}
+.feature-copy p.credit-note,.film-copy p.credit-note{color:var(--olive-ink);margin:.9rem 0 0}
+.runway-cap p.credit-note{color:var(--olive-ink);margin:.45rem 0 0}
+.src{display:inline-flex;align-items:center;min-height:32px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-ink);text-decoration:none}
+.src:hover{text-decoration:underline}
+.subhead{font-size:.8rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--olive-ink);margin:2.6rem 0 1.1rem;display:flex;align-items:center;gap:1rem}
+.subhead::after{content:"";flex:1;border-top:1px solid var(--line)}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.4rem}
+.feature .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.feature .strip .ph img{aspect-ratio:3/4}
+.feature-copy{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.4rem}
+.feature-copy h3{margin:.2rem 0 .5rem;font-size:1.3rem}
+.feature-copy p{color:var(--muted);margin:0}
+@media(max-width:860px){.feature{grid-template-columns:1fr}}
+.incoming{border:1.5px dashed var(--olive);border-radius:4px;padding:1.3rem;background:transparent}
+.incoming .tag{font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--olive-ink)}
+.incoming h3{margin:.5rem 0 .4rem;font-size:1.1rem}
+.incoming p{color:var(--muted);font-size:.9rem;margin:0}
+.film-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:2rem;align-items:center}
+.film-copy{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.8rem}
+.film-copy h3{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(2rem,4vw,3rem);line-height:1;margin:.4rem 0 .7rem}
+.film-copy p{color:var(--muted);margin:0 0 .8rem;max-width:32rem}
+.film-copy .credit{color:var(--ink);font-weight:700}
+.film-player{display:flex;flex-direction:column;gap:.55rem;min-width:0;margin:0}
+.film-player video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#101208;border:1px solid var(--line);border-radius:4px}
+.film-player figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.2rem 1.2rem}
+.film-hint{color:var(--muted);font-size:.85rem;margin:0}
+.runway-film{margin-bottom:2rem}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#101208;border-radius:4px;overflow:hidden}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.runway-cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1.2rem;align-items:baseline;padding:.8rem .1rem 0}
+.runway-cap h3{margin:0;font-size:1.05rem}
+.runway-cap p{color:var(--muted);font-size:.9rem;margin:.25rem 0 0}
+@media(max-width:860px){.film-layout{grid-template-columns:1fr;gap:1.2rem}}
+@media(max-width:560px){.film-copy{padding:1.3rem}}
+.about{max-width:1320px;margin:auto;padding:4.5rem 1.1rem 0}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center;background:var(--bg2);border-radius:6px;padding:1.2rem}
+.about-grid img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:top center;border-radius:4px}
+.about-copy{padding:1rem 1.4rem 1rem .4rem}
+.about-copy p{color:var(--muted);max-width:36rem}
+.about-copy .sig{font-family:"Pirata One",serif;font-size:2.2rem;color:var(--ink);margin:1rem 0 0}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr} .about-copy{padding:.4rem .4rem 1rem}}
+footer{max-width:1320px;margin:4.5rem auto 0;padding:2rem 1.1rem 3rem;border-top:1.5px solid var(--ink);display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:space-between}
+footer .brand{font-size:2.4rem}
+.foot-links{display:flex;flex-wrap:wrap;gap:.5rem;align-items:start}
+.foot-note{width:100%;color:var(--muted);font-size:.85rem}
+.lightbox{position:fixed;inset:0;z-index:80;background:#0b0d06;display:none;flex-direction:column;padding:1rem;padding-bottom:max(1rem,env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.lightbox.open{display:flex}
+.lb-top{display:flex;justify-content:space-between;align-items:center;color:#ece7db;gap:1rem}
+.lb-count{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#a9ad9b}
+.lb-btn{color:#ece7db;border:1.5px solid #ece7db66;border-radius:999px;padding:.6rem 1.1rem;font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;min-height:44px}
+.lb-stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:.8rem 3.4rem}
+.lb-stage img{max-width:min(920px,100%);max-height:100%;object-fit:contain;border-radius:4px}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;background:#101208cc;width:48px;height:48px;border-radius:50%;border:1.5px solid #ece7db66;color:#ece7db;font-size:1.3rem}
+.lb-cap{color:#ece7db;text-align:center;max-width:760px;margin:auto}
+.lb-cap h3{margin:0;font-size:1.15rem}
+.lb-cap .d{color:#d0836f;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.lb-cap p{color:#c9cdbc;margin:.35rem 0 .6rem;font-size:.92rem}
+.lb-cap a{color:#b7c292;font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+#lbPrev{left:.2rem} #lbNext{right:.2rem} @media(max-width:560px){.lb-nav{width:40px;height:40px} .lb-stage{padding:.8rem 2.7rem}}
+.music-bar{position:fixed;left:1rem;bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:flex;align-items:center;gap:.35rem;max-width:calc(100vw - 2rem);background:#101208e8;color:#ece7db;border:1px solid #ece7db44;border-radius:999px;padding:.45rem .9rem .45rem .45rem;backdrop-filter:blur(10px);box-shadow:0 12px 32px #00000040;transition:padding .35s ease,gap .35s ease,background .35s ease,box-shadow .35s ease}
+.music-toggle{display:flex;align-items:center;gap:.7rem;padding:0;text-align:left;min-width:0;transition:gap .35s ease}
+.music-icon{width:42px;height:42px;flex:0 0 42px;border-radius:50%;background:#ece7db;color:#101208;display:grid;place-items:center;transition:background .25s ease,color .25s ease,width .35s ease,height .35s ease,flex-basis .35s ease}
+.music-bar.playing .music-icon{background:#98a474}
+.music-icon svg{width:16px;height:16px;display:block;transition:width .35s ease,height .35s ease}
+.music-icon .icon-pause{display:none}
+.music-bar.playing .icon-play{display:none}
+.music-bar.playing .icon-pause{display:block}
+.music-text{min-width:0;line-height:1.25}
+.music-text strong{display:block;font-family:"Pirata One",serif;font-weight:400;font-size:1.15rem;letter-spacing:.02em;white-space:nowrap;transition:font-size .35s ease}
+/* Brief pulse on the icon while the track buffers after a tap. */
+.music-bar.loading .music-icon{animation:musicPulse 1s ease-in-out infinite}
+@keyframes musicPulse{0%,100%{opacity:1}50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){.music-bar.loading .music-icon{animation:none;opacity:.6}}
+/* Minimized pill: just play/pause + the song title, at all times. */
+.music-bar.minimized{gap:0;padding:.3rem .8rem .3rem .3rem;background:#101208d9;box-shadow:0 6px 18px #00000033}
+.music-bar.minimized .music-toggle{gap:.55rem}
+.music-bar.minimized .music-icon{width:34px;height:34px;flex-basis:34px}
+.music-bar.minimized .music-icon svg{width:13px;height:13px}
+.music-bar.minimized .music-text strong{font-size:1rem}
+@media(max-width:560px){.music-bar{left:.7rem;bottom:calc(.7rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))} .music-text strong{font-size:1.05rem} .music-bar.minimized .music-text strong{font-size:.95rem}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="#top">YahSoul<small>Naheim Yusuf · Handmade in LA</small></a>
+  <nav class="collections" aria-label="Collections">
+    <a href="#project-runway">Project Runway</a><a href="#quixotic">Quixotic</a><a href="#seeds">SEEDS</a><a href="#bugs">Bugs</a><a href="#archive">Archive</a>
+  </nav>
+  <div class="top-cta">
+    <a class="pill solid" href="https://www.instagram.com/yahsoul.atelier" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Fashion Portfolio · Los Angeles</p>
+    <h1>YahSoul</h1>
+    <p class="hero-sub">by Naheim Yusuf — designer &amp; patternmaker</p>
+    <p class="hero-tag">Project Runway Season 22 designer and creative director of YahSoul. Handmade in LA. <strong>Everything is pattern-made, cut and sewn by Naheim Yusuf.</strong> Free your mind, and YahSoul will follow.</p>
+    <div class="hero-actions">
+      <a class="btn solid" href="#project-runway">View the work</a>
+      <a class="btn" href="mailto:atelier@yahsoul.net">atelier@yahsoul.net</a>
+    </div>
+  </div>
+  <figure class="hero-fig" style="margin:0">
+    <img class="main" src="img-001.jpg" alt="Prince Set from the Quixotic capsule — Srijan in the black fireman-clasp set, as seen on Project Runway" style="object-position:center top">
+    <figcaption>Prince Set · Quixotic Capsule Collection · Pattern-made, cut and sewn by Naheim Yusuf.</figcaption>
+  </figure>
+</div>
+
+<div class="index"><div class="index-grid">
+  <a href="#project-runway"><span class="n">01</span><span class="t">Project Runway</span><span class="d">Season 22 · Mar 2026</span></a>
+  <a href="#quixotic"><span class="n">02</span><span class="t">Quixotic</span><span class="d">7-piece capsule · Sep 2026</span></a>
+  <a href="#seeds"><span class="n">03</span><span class="t">SEEDS</span><span class="d">SS25 runway · 18 looks</span></a>
+  <a href="#bugs"><span class="n">04</span><span class="t">Bugs Ushanka</span><span class="d">Four variants · May 2026</span></a>
+  <a href="#archive"><span class="n">05</span><span class="t">Archive</span><span class="d">Commissions &amp; early work</span></a>
+</div></div>
+
+
+<section class="collection" id="film" style="padding-top:3rem">
+  <div class="sec-head"><div>
+    <p class="kicker">Fashion Film</p><h2>Fashion Film</h2>
+    <p class="sec-desc"><strong>Directed and written by Naheim Yusuf.</strong></p>
+  </div><div class="sec-meta"><b>May 15, 2026</b>Director &amp; Writer</div></div>
+  <div class="film-layout">
+    <div class="film-copy">
+      <p class="kicker">Bug Ushankas</p>
+      <h3>Directed &amp;<br>Written by<br>Naheim Yusuf</h3>
+      <p class="credit">The four Bugs Ushanka variants in motion.</p>
+      <p>Creative direction @nahejm, choreography @only1cubanito7, shot and edited by @CSPRFILMS.</p>
+      <p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p>
+    </div>
+    <figure class="film-player">
+      <video controls autoplay muted loop playsinline preload="metadata" poster="img-002.jpg" aria-label="Bug Ushankas fashion film — directed and written by Naheim Yusuf">
+        <source src="media-1.mp4" type="video/mp4">
+        Your browser can't play this video. <a href="https://www.instagram.com/reel/DYXW6mEBDOS/?cnvx=MWd6aHhuMnpvamxoMQ==" target="_blank" rel="noopener">Watch it on Instagram instead.</a>
+      </video>
+      <figcaption>
+        <p class="film-hint">Playing muted — tap the speaker for sound.</p>
+        <a class="src" href="https://www.instagram.com/reel/DYXW6mEBDOS/?cnvx=MWd6aHhuMnpvamxoMQ==" target="_blank" rel="noopener">Watch on Instagram ↗</a>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="collection" id="project-runway">
+  <div class="sec-head"><div>
+    <p class="kicker">01 · Television</p><h2>Project Runway S22</h2>
+    <p class="sec-desc">Runway looks from Season 22 — paper-towel “denim,” bridal, jazz, and a handcrafted chain dress built from old iPods.</p>
+  </div><div class="sec-meta"><b>Mar 2026</b>Season 22</div></div>
+  <div class="grid"><article class="card ">
+  <button class="ph" type="button" data-title="“Denim” Set — Viva Paper Towels" data-date="Mar 2026" data-detail="Textile manipulation: a denim-look set constructed from Viva paper towels. Project Runway Season 22. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View “Denim” Set — Viva Paper Towels larger">
+    <img src="img-003.jpg" alt="“Denim” Set — Viva Paper Towels — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Project Runway S22</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>“Denim” Set — Viva Paper Towels</h3><time>Mar 2026</time></div>
+  <p>Textile manipulation: a denim-look set constructed from Viva paper towels. Project Runway Season 22.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Bridal Dress" data-date="Mar 2026" data-detail="Leather bodice with denim, sculpted into a sweeping bridal gown. Project Runway Season 22. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Bridal Dress larger">
+    <img src="img-004.jpg" alt="Bridal Dress — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Project Runway S22</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bridal Dress</h3><time>Mar 2026</time></div>
+  <p>Leather bodice with denim, sculpted into a sweeping bridal gown. Project Runway Season 22.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Bridal After-Party Look" data-date="Mar 2026" data-detail="Denim jacket with brocade pants — the bride, after hours. Project Runway Season 22. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Bridal After-Party Look larger">
+    <img src="img-005.jpg" alt="Bridal After-Party Look — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Project Runway S22</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bridal After-Party Look</h3><time>Mar 2026</time></div>
+  <p>Denim jacket with brocade pants — the bride, after hours. Project Runway Season 22.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Jazz-Inspired Look" data-date="Mar 2026" data-detail="Leather jacket with hickory-stripe pants. Project Runway Season 22. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Jazz-Inspired Look larger">
+    <img src="img-006.jpg" alt="Jazz-Inspired Look — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Project Runway S22</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Jazz-Inspired Look</h3><time>Mar 2026</time></div>
+  <p>Leather jacket with hickory-stripe pants. Project Runway Season 22.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+</article><article class="card wide">
+  <button class="ph" type="button" data-title="Chain Dress with Old iPods" data-date="Mar 2026" data-detail="Unconventional materials challenge: a handcrafted chain dress built with old iPods. Project Runway Season 22. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Chain Dress with Old iPods larger">
+    <img src="img-007.jpg" alt="Chain Dress with Old iPods — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Unconventional Materials</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Chain Dress with Old iPods</h3><time>Mar 2026</time></div>
+  <p>Unconventional materials challenge: a handcrafted chain dress built with old iPods. Project Runway Season 22.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Prince Vitae Set" data-date="Sep 25, 2026" data-detail="Debuted on Project Runway Season 22. 100% cotton black denim — fitted jacket with fireman-clasp closure, straight-leg denim with anti-theft wrap and hammer strap. Photographed by @michael_stocke. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DduMoNCDzis/" aria-label="View Prince Vitae Set larger">
+    <img src="img-008.jpg" alt="Prince Vitae Set — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Debuted on PR S22</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Prince Vitae Set</h3><time>Sep 25, 2026</time></div>
+  <p>Debuted on Project Runway Season 22. 100% cotton black denim — fitted jacket with fireman-clasp closure, straight-leg denim with anti-theft wrap and hammer strap. Photographed by @michael_stocke.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DduMoNCDzis/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article></div>
+</section>
+
+<section class="collection" id="quixotic">
+  <div class="sec-head"><div>
+    <p class="kicker">02 · Capsule Collection</p><h2>Quixotic</h2>
+    <p class="sec-desc">A 7-piece made-to-order capsule on the impractical pursuit of freedom — obsession with the craft, tunnel vision, and the treasure at the end of a quixotic path. “You may lose a battle, but the war isn’t over.” Photography @kaleb.kojo.</p>
+  </div><div class="sec-meta"><b>Sep 2026</b>7 pieces · Made to order</div></div>
+  <div class="grid"><article class="card ">
+  <button class="ph" type="button" data-title="Quixotic — Out Now" data-date="Sep 12, 2026" data-detail="The Quixotic capsule launch. Piero wearing the Flint Lock Set. Photography @kaleb.kojo, producer @geetika_sharma, HMU @tutukeulmted. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Quixotic — Out Now larger">
+    <img src="img-009.jpg" alt="Quixotic — Out Now — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:44% top"><span class="badge">Out now</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Quixotic — Out Now</h3><time>Sep 12, 2026</time></div>
+  <p>The Quixotic capsule launch. Piero wearing the Flint Lock Set. Photography @kaleb.kojo, producer @geetika_sharma, HMU @tutukeulmted.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Prince Set — Srijan" data-date="Sep 12, 2026" data-detail="Srijan wearing the Prince Set, as seen on Project Runway. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Prince Set — Srijan larger">
+    <img src="img-010.jpg" alt="Prince Set — Srijan — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:88% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Prince Set — Srijan</h3><time>Sep 12, 2026</time></div>
+  <p>Srijan wearing the Prince Set, as seen on Project Runway. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Prince Set — Srijan, Seated" data-date="Sep 12, 2026" data-detail="Srijan wearing the Prince Set, as seen on Project Runway. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Prince Set — Srijan, Seated larger">
+    <img src="img-011.jpg" alt="Prince Set — Srijan, Seated — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:90% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Prince Set — Srijan, Seated</h3><time>Sep 12, 2026</time></div>
+  <p>Srijan wearing the Prince Set, as seen on Project Runway. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Flint Lock Set — Piero" data-date="Sep 12, 2026" data-detail="Piero wearing the Flint Lock Set. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Flint Lock Set — Piero larger">
+    <img src="img-012.jpg" alt="Flint Lock Set — Piero — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:42% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Flint Lock Set — Piero</h3><time>Sep 12, 2026</time></div>
+  <p>Piero wearing the Flint Lock Set. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Hickory Bloomers — Kela" data-date="Sep 12, 2026" data-detail="Kela wearing the Hickory Bloomers. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Hickory Bloomers — Kela larger">
+    <img src="img-013.jpg" alt="Hickory Bloomers — Kela — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:82% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Hickory Bloomers — Kela</h3><time>Sep 12, 2026</time></div>
+  <p>Kela wearing the Hickory Bloomers. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Hickory Bloomers — Kela, Detail" data-date="Sep 12, 2026" data-detail="Kela wearing the Hickory Bloomers. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Hickory Bloomers — Kela, Detail larger">
+    <img src="img-014.jpg" alt="Hickory Bloomers — Kela, Detail — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:68% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Hickory Bloomers — Kela, Detail</h3><time>Sep 12, 2026</time></div>
+  <p>Kela wearing the Hickory Bloomers. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Cabineer Set — Ella" data-date="Sep 12, 2026" data-detail="Ella wearing the unisex Cabineer Set. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Cabineer Set — Ella larger">
+    <img src="img-015.jpg" alt="Cabineer Set — Ella — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:38% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Cabineer Set — Ella</h3><time>Sep 12, 2026</time></div>
+  <p>Ella wearing the unisex Cabineer Set. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Cabineer Set — Ella, Seated" data-date="Sep 12, 2026" data-detail="Ella wearing the unisex Cabineer Set. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Cabineer Set — Ella, Seated larger">
+    <img src="img-016.jpg" alt="Cabineer Set — Ella, Seated — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:76% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Cabineer Set — Ella, Seated</h3><time>Sep 12, 2026</time></div>
+  <p>Ella wearing the unisex Cabineer Set. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Cabineer Set — Ella, Reclined" data-date="Sep 12, 2026" data-detail="Ella wearing the unisex Cabineer Set. Photography @kaleb.kojo. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DdL4gBMFnNZ/" aria-label="View Cabineer Set — Ella, Reclined larger">
+    <img src="img-017.jpg" alt="Cabineer Set — Ella, Reclined — YahSoul by Naheim Yusuf" loading="lazy" style="object-position:86% top">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Cabineer Set — Ella, Reclined</h3><time>Sep 12, 2026</time></div>
+  <p>Ella wearing the unisex Cabineer Set. Photography @kaleb.kojo.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DdL4gBMFnNZ/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article></div>
+</section>
+
+<section class="collection" id="seeds">
+  <div class="sec-head"><div>
+    <p class="kicker">03 · Runway Collection</p><h2>SEEDS — SS25</h2>
+    <p class="sec-desc">The full SEEDS spring/summer 25 runway: eighteen looks, from Commander in Chief to Officer Iris. Omni trenches, Raichi pants, Bugs ushanka hats and the YahSoul revolutionary flag. Photographed by @devilladumps.</p>
+  </div><div class="sec-meta"><b>Jun 25, 2025</b>18 looks · SS25</div></div>
+  <div class="runway-film">
+    <div class="video-frame">
+      <iframe src="https://www.youtube.com/embed/7KXGEO6Kwj8" title="YahSoul SS25 ‘SEEDS’ — full runway show" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <div class="runway-cap">
+      <div><h3>YahSoul SS25 ‘SEEDS’ — Full Runway Show</h3>
+      <p>Watch the complete SEEDS runway, then browse all eighteen looks below.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+      <a class="src" href="https://youtu.be/7KXGEO6Kwj8?is=VBxDwOnjBnDgJiFq" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </div>
+  </div>
+  <div class="grid dense"><article class="card look">
+  <button class="ph" type="button" data-title="Look 01 — Commander in Chief" data-date="Jun 25, 2025" data-detail="“Father Yahsoul.” Green Omni Trench, Green Raichi, Bugs Unshanka, Archive Raglan Long Sleeve. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLWenphRipC/" aria-label="View Look 01 — Commander in Chief larger">
+    <img src="img-018.jpg" alt="Look 01 — Commander in Chief — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">01</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 01 — Commander in Chief</h3><time>Jun 25, 2025</time></div>
+  <p>“Father Yahsoul.” Green Omni Trench, Green Raichi, Bugs Unshanka, Archive Raglan Long Sleeve.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLWenphRipC/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 02 — The General" data-date="Jun 25, 2025" data-detail="“General Soul.” Black Omni Trench, Black Raichi, Bugs Unshanka. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVMLNtu-5Y/" aria-label="View Look 02 — The General larger">
+    <img src="img-019.jpg" alt="Look 02 — The General — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">02</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 02 — The General</h3><time>Jun 25, 2025</time></div>
+  <p>“General Soul.” Black Omni Trench, Black Raichi, Bugs Unshanka.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVMLNtu-5Y/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 03 — Private Ralu" data-date="Jun 25, 2025" data-detail="Green Clyde Top,Yahsoul Ringer Tee, Green Wrap Raichi. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVZ5SsOUjB/" aria-label="View Look 03 — Private Ralu larger">
+    <img src="img-020.jpg" alt="Look 03 — Private Ralu — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">03</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 03 — Private Ralu</h3><time>Jun 25, 2025</time></div>
+  <p>Green Clyde Top,Yahsoul Ringer Tee, Green Wrap Raichi.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVZ5SsOUjB/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 04 — Executioner Pierre" data-date="Jun 25, 2025" data-detail="Green Trench, Sun faded Raichi Pants, Bugs Unshanka. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVMNRnODuA/" aria-label="View Look 04 — Executioner Pierre larger">
+    <img src="img-021.jpg" alt="Look 04 — Executioner Pierre — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">04</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 04 — Executioner Pierre</h3><time>Jun 25, 2025</time></div>
+  <p>Green Trench, Sun faded Raichi Pants, Bugs Unshanka.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVMNRnODuA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 05 — Specialist Raven" data-date="Jun 25, 2025" data-detail="Green Omni Trench, Rouge Leather Mini Skirt/Belt , Bugs Unshanka. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVOaa6ONHh/" aria-label="View Look 05 — Specialist Raven larger">
+    <img src="img-022.jpg" alt="Look 05 — Specialist Raven — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">05</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 05 — Specialist Raven</h3><time>Jun 25, 2025</time></div>
+  <p>Green Omni Trench, Rouge Leather Mini Skirt/Belt , Bugs Unshanka.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVOaa6ONHh/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 06 — Officer Iris" data-date="Jun 25, 2025" data-detail="Black Bonnie Blouse, Spiral Hakama Skirt, Big Button Beret. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVO_UEuYVn/" aria-label="View Look 06 — Officer Iris larger">
+    <img src="img-023.jpg" alt="Look 06 — Officer Iris — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">06</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 06 — Officer Iris</h3><time>Jun 25, 2025</time></div>
+  <p>Black Bonnie Blouse, Spiral Hakama Skirt, Big Button Beret.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVO_UEuYVn/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 07 — Flag Bearer" data-date="Jun 25, 2025" data-detail="Yahsoul Revolutionary Flag, Sun faded Raichi Pants. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVPDGLupsp/" aria-label="View Look 07 — Flag Bearer larger">
+    <img src="img-024.jpg" alt="Look 07 — Flag Bearer — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">07</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 07 — Flag Bearer</h3><time>Jun 25, 2025</time></div>
+  <p>Yahsoul Revolutionary Flag, Sun faded Raichi Pants.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVPDGLupsp/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 08 — Corporal Kane" data-date="Jun 25, 2025" data-detail="Vitae Jacket, Green Raichi Pants. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVPk5CuF3Z/" aria-label="View Look 08 — Corporal Kane larger">
+    <img src="img-025.jpg" alt="Look 08 — Corporal Kane — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">08</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 08 — Corporal Kane</h3><time>Jun 25, 2025</time></div>
+  <p>Vitae Jacket, Green Raichi Pants.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVPk5CuF3Z/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 09 — Lady Liberty Raven" data-date="Jun 25, 2025" data-detail="Liberation Chiffon Dress. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVQzK0Ob7H/" aria-label="View Look 09 — Lady Liberty Raven larger">
+    <img src="img-026.jpg" alt="Look 09 — Lady Liberty Raven — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">09</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 09 — Lady Liberty Raven</h3><time>Jun 25, 2025</time></div>
+  <p>Liberation Chiffon Dress.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVQzK0Ob7H/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 10 — Sergeant Tyshawn" data-date="Jun 25, 2025" data-detail="Black Clyde Top, Black Raichi Pants, YahSoul Ringer Tee. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVRYijuqZh/" aria-label="View Look 10 — Sergeant Tyshawn larger">
+    <img src="img-027.jpg" alt="Look 10 — Sergeant Tyshawn — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">10</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 10 — Sergeant Tyshawn</h3><time>Jun 25, 2025</time></div>
+  <p>Black Clyde Top, Black Raichi Pants, YahSoul Ringer Tee.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVRYijuqZh/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 11 — Private First Class Ralu" data-date="Jun 25, 2025" data-detail="Black Omni Trench, Spiral Hakama Skirt. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVRRmAuWOL/" aria-label="View Look 11 — Private First Class Ralu larger">
+    <img src="img-028.jpg" alt="Look 11 — Private First Class Ralu — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">11</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 11 — Private First Class Ralu</h3><time>Jun 25, 2025</time></div>
+  <p>Black Omni Trench, Spiral Hakama Skirt.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVRRmAuWOL/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 12 — Pilot Askari" data-date="Jun 25, 2025" data-detail="Archive YahSoul Denim Jacket, Denim Raichi Shorts. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVR7uDOUPa/" aria-label="View Look 12 — Pilot Askari larger">
+    <img src="img-029.jpg" alt="Look 12 — Pilot Askari — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">12</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 12 — Pilot Askari</h3><time>Jun 25, 2025</time></div>
+  <p>Archive YahSoul Denim Jacket, Denim Raichi Shorts.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVR7uDOUPa/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 13 — Officer Iris" data-date="Jun 25, 2025" data-detail="Clyde Top, Bonnie Drawstring skirt. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVOY4Vv303/" aria-label="View Look 13 — Officer Iris larger">
+    <img src="img-030.jpg" alt="Look 13 — Officer Iris — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">13</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 13 — Officer Iris</h3><time>Jun 25, 2025</time></div>
+  <p>Clyde Top, Bonnie Drawstring skirt.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVOY4Vv303/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 14 — Juggernaut Pierre" data-date="Jun 25, 2025" data-detail="Juggernaut Jacket, B2 Cargos. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLWl-kXu-IP/" aria-label="View Look 14 — Juggernaut Pierre larger">
+    <img src="img-031.jpg" alt="Look 14 — Juggernaut Pierre — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">14</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 14 — Juggernaut Pierre</h3><time>Jun 25, 2025</time></div>
+  <p>Juggernaut Jacket, B2 Cargos.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLWl-kXu-IP/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 15 — Berserker Kane" data-date="Jun 25, 2025" data-detail="Still Suit Jacket, Green Raichi Pants. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVUIjDu_YX/" aria-label="View Look 15 — Berserker Kane larger">
+    <img src="img-032.jpg" alt="Look 15 — Berserker Kane — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">15</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 15 — Berserker Kane</h3><time>Jun 25, 2025</time></div>
+  <p>Still Suit Jacket, Green Raichi Pants.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVUIjDu_YX/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 16 — Pilot Askari" data-date="Jun 25, 2025" data-detail="Vitae Jacket, High Waisted Trousers. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVPZa-vU4d/" aria-label="View Look 16 — Pilot Askari larger">
+    <img src="img-033.jpg" alt="Look 16 — Pilot Askari — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">16</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 16 — Pilot Askari</h3><time>Jun 25, 2025</time></div>
+  <p>Vitae Jacket, High Waisted Trousers.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVPZa-vU4d/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 17 — Officer Iris" data-date="Jun 25, 2025" data-detail="Plaid Bonnie Top, Denim Raichi Shorts. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVPnHhvGIp/" aria-label="View Look 17 — Officer Iris larger">
+    <img src="img-034.jpg" alt="Look 17 — Officer Iris — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">17</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 17 — Officer Iris</h3><time>Jun 25, 2025</time></div>
+  <p>Plaid Bonnie Top, Denim Raichi Shorts.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVPnHhvGIp/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card look">
+  <button class="ph" type="button" data-title="Look 00 — Creative Director" data-date="Jun 25, 2025" data-detail="“General Soul.” Green Omni Trench, Green Wrap Raichi Pants. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLVP5KNP6iW/" aria-label="View Look 00 — Creative Director larger">
+    <img src="img-035.jpg" alt="Look 00 — Creative Director — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">00</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Look 00 — Creative Director</h3><time>Jun 25, 2025</time></div>
+  <p>“General Soul.” Green Omni Trench, Green Wrap Raichi Pants.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLVP5KNP6iW/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article></div>
+  <h3 class="subhead">SEEDS — Drop &amp; Film</h3>
+  <div class="grid"><article class="card ">
+  <button class="ph" type="button" data-title="SEEDS Pre-Order Drop" data-date="Jun 28, 2025" data-detail="Bugs Unshanka, Omni Trench, Raichi Pants and Ringer Tee. Photographer @katjayy_, model @jerrystrrong. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DLc5wijR4Pp/" aria-label="View SEEDS Pre-Order Drop larger">
+    <img src="img-036.jpg" alt="SEEDS Pre-Order Drop — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>SEEDS Pre-Order Drop</h3><time>Jun 28, 2025</time></div>
+  <p>Bugs Unshanka, Omni Trench, Raichi Pants and Ringer Tee. Photographer @katjayy_, model @jerrystrrong.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DLc5wijR4Pp/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Join the Revolution — Film" data-date="Apr 22, 2025" data-detail="E1 Omni Trench, Raichi Pants, YahSoul Yoot Suit. Videography @katjayy_. Watch the reel on Instagram. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DIwnAZ6JNEe/" aria-label="View Join the Revolution — Film larger">
+    <img src="img-037.jpg" alt="Join the Revolution — Film — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Join the Revolution — Film</h3><time>Apr 22, 2025</time></div>
+  <p>E1 Omni Trench, Raichi Pants, YahSoul Yoot Suit. Videography @katjayy_. Watch the reel on Instagram.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DIwnAZ6JNEe/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Omni Trench Film" data-date="May 30, 2025" data-detail="Made to order. 100% cotton herringbone twill and denim, fully lined. Watch the reel on Instagram. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DKScBxry7PQ/" aria-label="View Omni Trench Film larger">
+    <img src="img-038.jpg" alt="Omni Trench Film — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Omni Trench Film</h3><time>May 30, 2025</time></div>
+  <p>Made to order. 100% cotton herringbone twill and denim, fully lined. Watch the reel on Instagram.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DKScBxry7PQ/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article>
+  </div>
+</section>
+
+<section class="collection" id="bugs">
+  <div class="sec-head"><div>
+    <p class="kicker">04 · Headwear</p><h2>Bugs Ushanka</h2>
+    <p class="sec-desc">Four variants of the Bugs hat, each carrying its own meaning — Solaine, Gaia, Magnolia and Merlot — released May 15, 2026, with a film for every variant.</p>
+  </div><div class="sec-meta"><b>May 2026</b>4 variants</div></div>
+  <div class="grid"><article class="card ">
+  <button class="ph" type="button" data-title="Bugs Ushankas — The Lineup" data-date="May 2026" data-detail="The Bugs Ushanka lineup in merlot, olive, black, pink and cream, shown on mannequin heads. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Bugs Ushankas — The Lineup larger">
+    <img src="img-039.jpg" alt="Bugs Ushankas — The Lineup: five colorways in merlot, olive, black, pink and cream on mannequin heads — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">The Lineup</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bugs Ushankas — The Lineup</h3><time>May 2026</time></div>
+  <p>The Bugs Ushanka lineup in merlot, olive, black, pink and cream, shown on mannequin heads.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Bugs Ushanka — “Solaine”" data-date="May 13, 2026" data-detail="Release and surrender: the soft white tone is clarity after saturation — letting go without feeling defeated. Worn by Andrew. Photography @ft.fall3n / @y2kkstudioz. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DYSd-NxD_jK/" aria-label="View Bugs Ushanka — “Solaine” larger">
+    <img src="img-040.jpg" alt="Bugs Ushanka — “Solaine” — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Variant</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bugs Ushanka — “Solaine”</h3><time>May 13, 2026</time></div>
+  <p>Release and surrender: the soft white tone is clarity after saturation — letting go without feeling defeated. Worn by Andrew. Photography @ft.fall3n / @y2kkstudioz.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DYSd-NxD_jK/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Bugs Ushanka — “Gaia”" data-date="May 11, 2026" data-detail="Humbleness and gratitude, held against ambition — contentment and greed in balance. Worn by Jada. Photography @katjayy_. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DYNKmHulHoG/" aria-label="View Bugs Ushanka — “Gaia” larger">
+    <img src="img-041.jpg" alt="Bugs Ushanka — “Gaia” — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Variant</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bugs Ushanka — “Gaia”</h3><time>May 11, 2026</time></div>
+  <p>Humbleness and gratitude, held against ambition — contentment and greed in balance. Worn by Jada. Photography @katjayy_.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DYNKmHulHoG/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Bugs Ushanka — “Magnolia”" data-date="May 7, 2026" data-detail="Strength within vulnerability: soft pink delicacy against a resilient structure, like the magnolia flower. Worn by Phia. Photography @katjayy_. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DYCwh0QlMKb/" aria-label="View Bugs Ushanka — “Magnolia” larger">
+    <img src="img-042.jpg" alt="Bugs Ushanka — “Magnolia” — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Variant</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bugs Ushanka — “Magnolia”</h3><time>May 7, 2026</time></div>
+  <p>Strength within vulnerability: soft pink delicacy against a resilient structure, like the magnolia flower. Worn by Phia. Photography @katjayy_.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DYCwh0QlMKb/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Bugs Ushanka — “Merlot”" data-date="May 5, 2026" data-detail="Passion and desire under restraint — deep wine red for controlled obsession. Worn by Roman. Photography @katjayy_. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DX93Cf4mLhD/" aria-label="View Bugs Ushanka — “Merlot” larger">
+    <img src="img-043.jpg" alt="Bugs Ushanka — “Merlot” — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Variant</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bugs Ushanka — “Merlot”</h3><time>May 5, 2026</time></div>
+  <p>Passion and desire under restraint — deep wine red for controlled obsession. Worn by Roman. Photography @katjayy_.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DX93Cf4mLhD/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article></div>
+  <h3 class="subhead">Bugs — Films &amp; The Original</h3>
+  <div class="grid dense"><article class="card film">
+  <button class="ph" type="button" data-title="Bug Ushankas — Launch Film" data-date="May 15, 2026" data-detail="The four variants in motion. Creative direction @nahejm, choreography @only1cubanito7, shot and edited by @CSPRFILMS. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DYXW6mEBDOS/" aria-label="View Bug Ushankas — Launch Film larger">
+    <img src="img-044.jpg" alt="Bug Ushankas — Launch Film — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bug Ushankas — Launch Film</h3><time>May 15, 2026</time></div>
+  <p>The four variants in motion. Creative direction @nahejm, choreography @only1cubanito7, shot and edited by @CSPRFILMS.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DYXW6mEBDOS/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article><article class="card film">
+  <button class="ph" type="button" data-title="“Solaine” — Film" data-date="May 14, 2026" data-detail="“If black is the absorption of everything around you, white becomes the release of it.” Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DYUyG3yh4Q5/" aria-label="View “Solaine” — Film larger">
+    <img src="img-045.jpg" alt="“Solaine” — Film — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>“Solaine” — Film</h3><time>May 14, 2026</time></div>
+  <p>“If black is the absorption of everything around you, white becomes the release of it.”</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DYUyG3yh4Q5/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article><article class="card film">
+  <button class="ph" type="button" data-title="“Gaia” — Film" data-date="May 12, 2026" data-detail="“I am grateful for everything I have, and I am grateful for everything I will have.” Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DYPvTXhB0xL/" aria-label="View “Gaia” — Film larger">
+    <img src="img-046.jpg" alt="“Gaia” — Film — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>“Gaia” — Film</h3><time>May 12, 2026</time></div>
+  <p>“I am grateful for everything I have, and I am grateful for everything I will have.”</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DYPvTXhB0xL/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article><article class="card film">
+  <button class="ph" type="button" data-title="“Magnolia” — Film" data-date="May 8, 2026" data-detail="Vulnerability and strength, existing at the same time. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DYFWdeaAcTH/" aria-label="View “Magnolia” — Film larger">
+    <img src="img-047.jpg" alt="“Magnolia” — Film — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>“Magnolia” — Film</h3><time>May 8, 2026</time></div>
+  <p>Vulnerability and strength, existing at the same time.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DYFWdeaAcTH/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article><article class="card film">
+  <button class="ph" type="button" data-title="“Merlot” — Film" data-date="May 6, 2026" data-detail="Holding passion with restraint and intention. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DYAKvijgWIS/" aria-label="View “Merlot” — Film larger">
+    <img src="img-048.jpg" alt="“Merlot” — Film — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>“Merlot” — Film</h3><time>May 6, 2026</time></div>
+  <p>Holding passion with restraint and intention.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DYAKvijgWIS/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article><article class="card film">
+  <button class="ph" type="button" data-title="Bugs Unshanka — The Original" data-date="Dec 2, 2024" data-detail="The first Bugs Unshanka hat by YahSoul, before the four variants. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/reel/DDF0t-7TX3O/" aria-label="View Bugs Unshanka — The Original larger">
+    <img src="img-049.jpg" alt="Bugs Unshanka — The Original — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Bugs Unshanka — The Original</h3><time>Dec 2, 2024</time></div>
+  <p>The first Bugs Unshanka hat by YahSoul, before the four variants.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/reel/DDF0t-7TX3O/" target="_blank" rel="noopener">Watch reel ↗</a></div>
+</article></div>
+</section>
+
+<section class="collection" id="archive">
+  <div class="sec-head"><div>
+    <p class="kicker">05 · Additional Work</p><h2>Archive</h2>
+    <p class="sec-desc">Early pieces, one-of-one commissions, collaborations and styling work — ungrouped, in the order it was made and found.</p>
+  </div><div class="sec-meta"><b>2023 —</b>Commissions &amp; collabs</div></div>
+
+  <div class="feature">
+    <div class="strip">
+      <button class="ph" type="button" data-title="Victorian Jacket" data-date="Oct 20, 2023" data-detail="Black Victorian jacket with white lace trim, worn with a pleated skirt. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Victorian Jacket larger"><img src="img-050.jpg" alt="Victorian Jacket full look — YahSoul" loading="lazy"></button>
+      <button class="ph" type="button" data-title="Victorian Jacket — Detail" data-date="Oct 20, 2023" data-detail="Lace-trim detail on the Victorian jacket sleeve and collar. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Victorian Jacket detail larger"><img src="img-051.jpg" alt="Victorian Jacket lace detail — YahSoul" loading="lazy"></button>
+      <button class="ph" type="button" data-title="Victorian Jacket" data-date="Oct 20, 2023" data-detail="Black Victorian jacket with white lace trim, worn with a pleated skirt. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Victorian Jacket larger"><img src="img-052.jpg" alt="Victorian Jacket full look — YahSoul" loading="lazy"></button>
+    </div>
+    <div class="feature-copy">
+      <p class="kicker">Oct 20, 2023 · Early Work</p>
+      <h3>Victorian Jacket</h3>
+      <p>Black jacket with white lace trim at the collar and cuffs, worn with a long pleated skirt — an early statement of the YahSoul silhouette: historical romance cut with streetwear weight.</p>
+      <p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p>
+    </div>
+  </div>
+
+  <div class="grid"><article class="card ">
+  <button class="ph" type="button" data-title="Rolling Loud — Styling Left Brain" data-date="Nov 2026" data-detail="Naheim Yusuf styled Left Brain for Rolling Loud. The dark denim jacket with spine-like spikes down the back was pattern-made, cut and sewn by Naheim Yusuf, worn with cargo pants with eyelet detailing." data-link="" aria-label="View Rolling Loud — Styling Left Brain larger">
+    <img src="img-053.jpg" alt="Rolling Loud — Styling Left Brain — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Styling</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Rolling Loud — Styling Left Brain</h3><time>Nov 2026</time></div>
+  <p>Naheim Yusuf styled Left Brain for Rolling Loud. The dark denim jacket with spine-like spikes down the back was <strong>pattern-made, cut and sewn by Naheim Yusuf</strong>, worn with cargo pants with eyelet detailing.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Rolling Loud — Left Brain, Front" data-date="Nov 2026" data-detail="Left Brain styled by Naheim Yusuf for Rolling Loud. The frayed dark denim jacket was pattern-made, cut and sewn by Naheim Yusuf — layered paneling, eyelet cargos and beaded chain." data-link="" aria-label="View Rolling Loud — Left Brain, Front larger">
+    <img src="img-054.jpg" alt="Rolling Loud — Left Brain, Front — YahSoul by Naheim Yusuf" loading="lazy"><span class="badge">Styling</span>
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Rolling Loud — Left Brain, Front</h3><time>Nov 2026</time></div>
+  <p>Left Brain styled by Naheim Yusuf for Rolling Loud. The frayed dark denim jacket was <strong>pattern-made, cut and sewn by Naheim Yusuf</strong> — layered paneling, eyelet cargos and beaded chain.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Public Enemy Trench Coat" data-date="Aug 10, 2026" data-detail="91.ism × YahSoul. Shot and edited by @sebastian_bilger, styled by @jujiadalia, talent @roryisrad. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/Db377lAklIL/" aria-label="View Public Enemy Trench Coat larger">
+    <img src="img-055.jpg" alt="Public Enemy Trench Coat — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Public Enemy Trench Coat</h3><time>Aug 10, 2026</time></div>
+  <p>91.ism × YahSoul. Shot and edited by @sebastian_bilger, styled by @jujiadalia, talent @roryisrad.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/Db377lAklIL/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Public Enemy Trench Coat — Back" data-date="Aug 10, 2026" data-detail="91.ism × YahSoul. Shot and edited by @sebastian_bilger, styled by @jujiadalia, talent @roryisrad. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/Db377lAklIL/" aria-label="View Public Enemy Trench Coat — Back larger">
+    <img src="img-056.jpg" alt="Public Enemy Trench Coat — Back — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Public Enemy Trench Coat — Back</h3><time>Aug 10, 2026</time></div>
+  <p>91.ism × YahSoul. Shot and edited by @sebastian_bilger, styled by @jujiadalia, talent @roryisrad.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/Db377lAklIL/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Public Enemy Trench Coat — Detail" data-date="Aug 10, 2026" data-detail="91.ism × YahSoul. Shot and edited by @sebastian_bilger, styled by @jujiadalia, talent @roryisrad. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/Db377lAklIL/" aria-label="View Public Enemy Trench Coat — Detail larger">
+    <img src="img-057.jpg" alt="Public Enemy Trench Coat — Detail — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Public Enemy Trench Coat — Detail</h3><time>Aug 10, 2026</time></div>
+  <p>91.ism × YahSoul. Shot and edited by @sebastian_bilger, styled by @jujiadalia, talent @roryisrad.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/Db377lAklIL/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul × 91.ism — Berry Neffcourt" data-date="Aug 5, 2026" data-detail="Berry Neffcourt kneeling, head bowed, in the black ruffled lace-up shirt and pinstripe wide-leg trousers. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt). Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DbqlH8ZFJIA/" aria-label="View YahSoul × 91.ism — Berry Neffcourt larger">
+    <img src="img-058.jpg" alt="YahSoul × 91.ism — Berry Neffcourt — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul × 91.ism — Berry Neffcourt</h3><time>Aug 5, 2026</time></div>
+  <p>Berry Neffcourt kneeling, head bowed, in the black ruffled lace-up shirt and pinstripe wide-leg trousers. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt).</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DbqlH8ZFJIA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul × 91.ism — Berry, Seated" data-date="Aug 5, 2026" data-detail="Berry Neffcourt seated on the red carpet in the black ruffled lace-up shirt and pinstripe wide-leg trousers. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt). Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DbqlH8ZFJIA/" aria-label="View YahSoul × 91.ism — Berry, Seated larger">
+    <img src="img-059.jpg" alt="YahSoul × 91.ism — Berry, Seated — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul × 91.ism — Berry, Seated</h3><time>Aug 5, 2026</time></div>
+  <p>Berry Neffcourt seated on the red carpet in the black ruffled lace-up shirt and pinstripe wide-leg trousers. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt).</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DbqlH8ZFJIA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul × 91.ism — Berry, Contact Sheet" data-date="Aug 5, 2026" data-detail="Nine frames of Berry Neffcourt kneeling and crouching on the red carpet. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt). Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DbqlH8ZFJIA/" aria-label="View YahSoul × 91.ism — Berry, Contact Sheet larger">
+    <img src="img-060.jpg" alt="YahSoul × 91.ism — Berry, Contact Sheet — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul × 91.ism — Berry, Contact Sheet</h3><time>Aug 5, 2026</time></div>
+  <p>Nine frames of Berry Neffcourt kneeling and crouching on the red carpet. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt).</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DbqlH8ZFJIA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul × 91.ism — Berry Kneeling" data-date="Aug 5, 2026" data-detail="Berry Neffcourt kneeling on the red carpet, head bowed into his hands. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt). Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DbqlH8ZFJIA/" aria-label="View YahSoul × 91.ism — Berry Kneeling larger">
+    <img src="img-061.jpg" alt="YahSoul × 91.ism — Berry Kneeling — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul × 91.ism — Berry Kneeling</h3><time>Aug 5, 2026</time></div>
+  <p>Berry Neffcourt kneeling on the red carpet, head bowed into his hands. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt).</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DbqlH8ZFJIA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul × 91.ism — Berry, Double Exposure" data-date="Aug 5, 2026" data-detail="Double-exposure portrait of Berry Neffcourt covering his face, in the ruffled lace-up shirt and pinstripe trousers. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt). Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DbqlH8ZFJIA/" aria-label="View YahSoul × 91.ism — Berry, Double Exposure larger">
+    <img src="img-062.jpg" alt="YahSoul × 91.ism — Berry, Double Exposure — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul × 91.ism — Berry, Double Exposure</h3><time>Aug 5, 2026</time></div>
+  <p>Double-exposure portrait of Berry Neffcourt covering his face, in the ruffled lace-up shirt and pinstripe trousers. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt).</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DbqlH8ZFJIA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul × 91.ism — Berry, Full Look" data-date="Aug 5, 2026" data-detail="The full look on Berry Neffcourt: black ruffled lace-up shirt, pinstripe wide-leg trousers and platform shoes. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt). Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DbqlH8ZFJIA/" aria-label="View YahSoul × 91.ism — Berry, Full Look larger">
+    <img src="img-063.jpg" alt="YahSoul × 91.ism — Berry, Full Look — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul × 91.ism — Berry, Full Look</h3><time>Aug 5, 2026</time></div>
+  <p>The full look on Berry Neffcourt: black ruffled lace-up shirt, pinstripe wide-leg trousers and platform shoes. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt).</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DbqlH8ZFJIA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul × 91.ism — Berry in Black &amp; White" data-date="Aug 5, 2026" data-detail="Black-and-white close portrait of Berry Neffcourt in profile. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt). Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DbqlH8ZFJIA/" aria-label="View YahSoul × 91.ism — Berry in Black &amp; White larger">
+    <img src="img-064.jpg" alt="YahSoul × 91.ism — Berry in Black &amp; White — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul × 91.ism — Berry in Black &amp; White</h3><time>Aug 5, 2026</time></div>
+  <p>Black-and-white close portrait of Berry Neffcourt in profile. Shot and edited by Sebastian Bilger (@sebastian_bilger), styled by @jujiadalia, talent Berry Neffcourt (@berryneffcourt).</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DbqlH8ZFJIA/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Lamb Leather Tool Belt Mini Skirt" data-date="Jun 3, 2025" data-detail="Lamb leather tool-belt mini skirt with chain detail, shot on a car hood. Pattern-made, cut and sewn by Naheim Yusuf." data-link="" aria-label="View Lamb Leather Tool Belt Mini Skirt larger">
+    <img src="img-065.jpg" alt="Lamb Leather Tool Belt Mini Skirt — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Lamb Leather Tool Belt Mini Skirt</h3><time>Jun 3, 2025</time></div>
+  <p>Lamb leather tool-belt mini skirt with chain detail, shot on a car hood.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Seven Sol for YahSoul Atelier" data-date="May 29, 2025" data-detail="Omni trench and Raichi styling, shot outdoors. Via @qthouxan. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/DKPp_31JvaL/" aria-label="View Seven Sol for YahSoul Atelier larger">
+    <img src="img-066.jpg" alt="Seven Sol for YahSoul Atelier — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Seven Sol for YahSoul Atelier</h3><time>May 29, 2025</time></div>
+  <p>Omni trench and Raichi styling, shot outdoors. Via @qthouxan.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/DKPp_31JvaL/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="YahSoul Carpenter Slacks" data-date="Aug 3, 2024" data-detail="Made to order. Talent @oatmyilk, photographer @yahhson10k. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/C-NtyyBv2I4/" aria-label="View YahSoul Carpenter Slacks larger">
+    <img src="img-067.jpg" alt="YahSoul Carpenter Slacks — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>YahSoul Carpenter Slacks</h3><time>Aug 3, 2024</time></div>
+  <p>Made to order. Talent @oatmyilk, photographer @yahhson10k.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/C-NtyyBv2I4/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article><article class="card ">
+  <button class="ph" type="button" data-title="Carpenter Slack — Details" data-date="Jul 28, 2024" data-detail="Design and sewn by Naheim Yusuf: wrap with patch pocket, 7 pockets, hammer strap. Photography @poorlymadecarlos. Pattern-made, cut and sewn by Naheim Yusuf." data-link="https://www.instagram.com/p/C9-_cevSB8C/" aria-label="View Carpenter Slack — Details larger">
+    <img src="img-068.jpg" alt="Carpenter Slack — Details — YahSoul by Naheim Yusuf" loading="lazy">
+  </button>
+  <div class="meta"><div class="meta-top"><h3>Carpenter Slack — Details</h3><time>Jul 28, 2024</time></div>
+  <p>Design and sewn by Naheim Yusuf: wrap with patch pocket, 7 pockets, hammer strap. Photography @poorlymadecarlos.</p><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p><a class="src" href="https://www.instagram.com/p/C9-_cevSB8C/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</article>
+  </div>
+</section>
+
+<div class="about"><div class="about-grid">
+  <img src="img-011.jpg" alt="Prince Set from the Quixotic capsule — YahSoul" style="object-position:90% top">
+  <div class="about-copy">
+    <p class="kicker">About</p>
+    <h2>Naheim Yusuf</h2>
+    <p>Naheim Yusuf is the current creative director and owner of YahSoul, the brand founded by his father Omar Mohammed. An LA designer and patternmaker and a Project Runway Season 22 designer, he makes YahSoul by hand in Los Angeles — trenches, Raichi pants, Bugs ushanka hats and one-of-one commissions built around a single instruction: free your mind, and YahSoul will follow.</p>
+    <p><strong>Everything shown here is pattern-made, cut and sewn by Naheim Yusuf.</strong> For commissions, styling, collaborations and press, reach the atelier directly.</p>
+    <div class="hero-actions" style="margin-top:1.2rem">
+      <a class="btn solid" href="mailto:atelier@yahsoul.net">Email the atelier</a>
+      <a class="btn" href="https://www.instagram.com/yahsoul.atelier" target="_blank" rel="noopener">@yahsoul.atelier</a>
+    </div>
+    <p class="sig">YahSoul</p>
+  </div>
+</div></div>
+</main>
+
+<footer>
+  <div><a class="brand" href="#top">YahSoul</a>
+  <div style="color:var(--muted);font-size:.9rem;margin-top:.4rem">by Naheim Yusuf · Handmade in LA<br><strong>Everything is pattern-made, cut and sewn by Naheim Yusuf.</strong><br>Free your mind &amp; YahSoul will follow.</div></div>
+  <div class="foot-links">
+    <a class="pill" href="https://www.instagram.com/yahsoul.atelier" target="_blank" rel="noopener">Instagram</a>
+    <a class="pill" href="mailto:atelier@yahsoul.net">Email</a>
+    <a class="pill" href="#top">Back to top</a>
+  </div>
+  <p class="foot-note">Portfolio assembled December 2026 from the YahSoul archive and @yahsoul.atelier. Tap any photo to view it larger; Instagram links open the original post or reel.</p>
+</footer>
+
+<!-- Audio only: no visible player, just this minimized play/pause pill. The track starts at 1:13, past the spoken intro. -->
+<div class="music-bar minimized" id="musicBar">
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Play Maggot Brain by Funkadelic">
+    <span class="music-icon" aria-hidden="true">
+      <svg class="icon-play" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.2v11.6c0 .8.9 1.3 1.6.9l8-5.8c.6-.4.6-1.4 0-1.8l-8-5.8C4.9.9 4 1.4 4 2.2z"/></svg>
+      <svg class="icon-pause" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2.5" width="3.6" height="11" rx="1"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="1"/></svg>
+    </span>
+    <span class="music-text"><strong>Maggot Brain — Funkadelic</strong></span>
+  </button>
+</div>
+<audio id="musicAudio" src="media-2.m4a" preload="metadata"></audio>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-top"><span class="lb-count" id="lbCount"></span>
+  <button class="lb-btn" id="lbClose" type="button">Close ✕</button></div>
+  <div class="lb-stage">
+    <button class="lb-nav" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+    <img id="lbImg" src="img-010.jpg" alt="">
+    <button class="lb-nav" id="lbNext" type="button" aria-label="Next photo">›</button>
+  </div>
+  <div class="lb-cap"><div class="d" id="lbDate"></div><h3 id="lbTitle"></h3><p id="lbDetail"></p>
+  <a id="lbLink" href="#" target="_blank" rel="noopener">View on Instagram ↗</a></div>
+</div>
+
+<script>
+(function(){
+  var film = document.querySelector('.film-player video');
+  if (film && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    film.removeAttribute('autoplay'); film.pause();
+  }
+  var triggers = Array.prototype.slice.call(document.querySelectorAll('button.ph'));
+  var lb = document.getElementById('lightbox'), img = document.getElementById('lbImg');
+  var title = document.getElementById('lbTitle'), date = document.getElementById('lbDate');
+  var detail = document.getElementById('lbDetail'), link = document.getElementById('lbLink');
+  var count = document.getElementById('lbCount'), idx = 0, lastFocus = null;
+  function show(i){
+    idx = (i + triggers.length) % triggers.length;
+    var t = triggers[idx], im = t.querySelector('img');
+    img.src = im.src; img.alt = im.alt;
+    title.textContent = t.getAttribute('data-title') || '';
+    date.textContent = t.getAttribute('data-date') || '';
+    detail.textContent = t.getAttribute('data-detail') || '';
+    var href = t.getAttribute('data-link');
+    if (href) { link.href = href; link.style.display = ''; } else { link.style.display = 'none'; }
+    count.textContent = (idx + 1) + ' / ' + triggers.length;
+  }
+  function open(i){ lastFocus = document.activeElement; show(i); lb.classList.add('open');
+    document.body.style.overflow = 'hidden'; document.getElementById('lbClose').focus(); }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus(); }
+  triggers.forEach(function(t, i){ t.addEventListener('click', function(){ open(i); }); });
+  document.getElementById('lbClose').addEventListener('click', close);
+  document.getElementById('lbPrev').addEventListener('click', function(){ show(idx - 1); });
+  document.getElementById('lbNext').addEventListener('click', function(){ show(idx + 1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+</script>
+<script>
+(function(){
+  var bar = document.getElementById('musicBar');
+  var toggle = document.getElementById('musicToggle');
+  var audio = document.getElementById('musicAudio');
+  var film = document.querySelector('.film-player video');
+  var wantPlay = false, pausedForFilm = false, mutingFilmForSong = false;
+  var START_AT = 73; // 1:13 — skip the spoken intro, start where the guitar comes in.
+  audio.volume = 0.4;
+
+  function seekToStart(){
+    try { audio.currentTime = START_AT; } catch (e) {}
+  }
+  // Pre-seek as soon as the metadata arrives so the first tap plays from
+  // 1:13 immediately, with no blip of the intro while a seek catches up.
+  audio.addEventListener('loadedmetadata', function(){
+    if (audio.currentTime < START_AT) seekToStart();
+  });
+  // Loop back to 1:13 rather than 0:00, so the intro never replays.
+  audio.addEventListener('ended', function(){
+    seekToStart();
+    if (wantPlay) {
+      var attempt = audio.play();
+      if (attempt && attempt.catch) {
+        attempt.catch(function(){
+          if (audio.paused) { wantPlay = false; bar.classList.remove('loading'); render(); }
+        });
+      }
+    }
+  });
+
+  function render(){
+    var playing = wantPlay;
+    bar.classList.toggle('playing', playing);
+    toggle.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    toggle.setAttribute('aria-label', (playing ? 'Pause' : 'Play') + ' Maggot Brain by Funkadelic');
+  }
+  function playSong(){
+    wantPlay = true; pausedForFilm = false;
+    if (film && !film.muted && film.volume > 0) {
+      mutingFilmForSong = true; film.muted = true;
+      setTimeout(function(){ mutingFilmForSong = false; }, 0);
+    }
+    // If the tap beat the metadata, seek now; the loadedmetadata handler
+    // above re-applies the start point if this seek lands too early.
+    if (audio.currentTime < START_AT) seekToStart();
+    bar.classList.add('loading');
+    render();
+    var attempt = audio.play();
+    if (attempt && attempt.catch) {
+      attempt.catch(function(){
+        if (audio.paused) { wantPlay = false; bar.classList.remove('loading'); render(); }
+      });
+    }
+  }
+  function pauseSong(){
+    wantPlay = false; pausedForFilm = false;
+    audio.pause();
+    bar.classList.remove('loading');
+    render();
+  }
+  toggle.addEventListener('click', function(){
+    if (wantPlay) pauseSong(); else playSong();
+  });
+  audio.addEventListener('playing', function(){ bar.classList.remove('loading'); render(); });
+  audio.addEventListener('waiting', function(){ if (wantPlay) bar.classList.add('loading'); });
+  audio.addEventListener('error', function(){
+    wantPlay = false; pausedForFilm = false;
+    bar.classList.remove('loading'); render();
+  }, true);
+
+  // The fashion film's sound takes priority over the background song.
+  function filmSoundOn(){ return film && !film.muted && film.volume > 0 && !film.paused && !film.ended; }
+  if (film) {
+    var onFilmChange = function(){
+      if (mutingFilmForSong) return;
+      if (filmSoundOn() && wantPlay) {
+        pausedForFilm = true; wantPlay = false;
+        audio.pause();
+        bar.classList.remove('loading');
+        render();
+      } else if (pausedForFilm && !filmSoundOn()) {
+        playSong();
+      }
+    };
+    film.addEventListener('volumechange', onFilmChange);
+    film.addEventListener('play', onFilmChange);
+    film.addEventListener('pause', onFilmChange);
+    film.addEventListener('ended', onFilmChange);
+  }
+  render();
+})();
+</script>
+</body>
+</html>
