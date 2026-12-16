@@ -46,7 +46,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .topbar{position:sticky;top:0;z-index:40;background:var(--bar);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .topbar-in{max-width:1320px;margin:auto;display:flex;align-items:center;gap:1rem;padding:.55rem 1.1rem}
 .brand{font-family:"Pirata One",serif;font-size:1.65rem;letter-spacing:.02em;text-decoration:none;line-height:1;white-space:nowrap}
-.brand small{font-family:Archivo,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:block;margin-top:.15rem}
+.brand small{font-family:Archivo,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);display:block;margin-top:.15rem}
+@media(max-width:560px){.brand{font-size:1.4rem} .brand small{font-size:.54rem;letter-spacing:.14em} .topbar-in{gap:.6rem} .pill{padding:.55rem .75rem}}
 nav.collections{display:flex;gap:.25rem;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav.collections a{text-decoration:none;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.65rem .7rem;white-space:nowrap;border-radius:999px}
 nav.collections a:hover{background:var(--bg2)}
@@ -57,7 +58,7 @@ nav.collections a:hover{background:var(--bg2)}
 .hero{max-width:1320px;margin:auto;padding:1.2rem 1.1rem 0;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:stretch}
 .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:2rem 0}
 .kicker{font-size:.75rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--olive-ink);margin:0 0 1rem}
-h1{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(4.2rem,11vw,9.5rem);line-height:.88;margin:0}
+h1{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(3.6rem,7.4vw,7rem);line-height:.92;margin:0;overflow-wrap:break-word}
 .hero-sub{font-size:clamp(1.15rem,2.4vw,1.6rem);font-weight:600;margin:1.1rem 0 .4rem}
 .hero-tag{color:var(--muted);font-size:1.02rem;max-width:34rem;margin:0 0 1.6rem}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem}
@@ -66,7 +67,7 @@ h1{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(4.2rem,11vw,9.
 .hero-fig{position:relative;min-height:520px}
 .hero-fig img.main{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:4px}
 .hero-fig figcaption{position:absolute;left:.8rem;bottom:.8rem;max-width:calc(100% - 1.6rem);background:#101208d9;color:#ece7db;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.5rem .8rem;border-radius:14px}
-@media(max-width:860px){.hero{grid-template-columns:1fr;gap:1rem} .hero-copy{padding:.6rem 0 0} .hero-fig{min-height:0;aspect-ratio:4/5}}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:1rem} .hero-copy{padding:.6rem 0 0} .hero-fig{min-height:0;aspect-ratio:4/5} h1{font-size:clamp(4.6rem,17vw,6.4rem);line-height:.9} h1 span{display:block}}
 .index{max-width:1320px;margin:2.2rem auto 0;padding:0 1.1rem}
 .index-grid{display:grid;grid-template-columns:repeat(6,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
 .index a{text-decoration:none;padding:1rem .9rem 1.1rem;border-left:1px solid var(--line)}
@@ -191,7 +192,7 @@ footer .brand{font-size:2.4rem}
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
-  <a class="brand" href="#top">YahSoul<small>Naheim Yusuf · Handmade in LA</small></a>
+  <a class="brand" href="#top">Naheim Yusuf<small>YahSoul · Handmade in LA</small></a>
   <nav class="collections" aria-label="Collections">
     <a href="#project-runway">Project Runway</a><a href="#quixotic">Quixotic</a><a href="#seeds">SEEDS</a><a href="#bugs">Bugs</a><a href="#archive">Archive</a><a href="#publications">Publications</a>
   </nav>
@@ -204,8 +205,8 @@ footer .brand{font-size:2.4rem}
 <div class="hero">
   <div class="hero-copy">
     <p class="kicker">Fashion Portfolio · Los Angeles</p>
-    <h1>YahSoul</h1>
-    <p class="hero-sub">by Naheim Yusuf — designer &amp; patternmaker</p>
+    <h1><span>Naheim</span> <span>Yusuf</span></h1>
+    <p class="hero-sub">Designer &amp; patternmaker — creative director and owner of YahSoul</p>
     <p class="hero-tag">Project Runway Season 22 designer and creative director of YahSoul. Handmade in LA. <strong>Everything is pattern-made, cut and sewn by Naheim Yusuf.</strong> Free your mind, and YahSoul will follow.</p>
     <div class="hero-actions">
       <a class="btn solid" href="#project-runway">View the work</a>
