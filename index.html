@@ -56,6 +56,14 @@ nav.collections a:hover{background:var(--bg2)}
 .pill{text-decoration:none;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.62rem .95rem;border:1.5px solid var(--ink);border-radius:999px;white-space:nowrap}
 .pill.solid{background:var(--ink);color:var(--bg)}
 @media(max-width:900px){nav.collections{display:none} .top-cta .pill:not(.solid){display:none}}
+.quicknav{display:none}
+@media(max-width:900px){
+  .quicknav{display:flex;gap:.35rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:.45rem 1.1rem .55rem;border-top:1px solid var(--line)}
+  .quicknav::-webkit-scrollbar{display:none}
+  .quicknav a{flex:0 0 auto;text-decoration:none;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:.55rem .8rem;border:1px solid var(--line);border-radius:999px;white-space:nowrap;line-height:1}
+  .quicknav a.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  section.collection,.about{scroll-margin-top:112px}
+}
 .hero{max-width:1320px;margin:auto;padding:1.2rem 1.1rem 0;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:stretch}
 .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:2rem 0}
 .kicker{font-size:.75rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--olive-ink);margin:0 0 1rem}
@@ -156,7 +164,7 @@ h2{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6
 @media(max-width:560px){.press-card{padding:1.3rem}}
 @media(max-width:860px){.film-layout{grid-template-columns:1fr;gap:1.2rem}}
 @media(max-width:560px){.film-copy{padding:1.3rem}}
-.about{max-width:1320px;margin:auto;padding:4.5rem 1.1rem 0}
+.about{max-width:1320px;margin:auto;padding:4.5rem 1.1rem 0;scroll-margin-top:76px}
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center;background:var(--bg2);border-radius:6px;padding:1.2rem}
 .about-grid img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:top center;border-radius:4px}
 .about-copy{padding:1rem 1.4rem 1rem .4rem}
@@ -218,7 +226,11 @@ footer .brand{font-size:2.4rem}
   <div class="top-cta">
     <a class="pill solid" href="https://www.instagram.com/yahsoul.atelier" target="_blank" rel="noopener">Instagram</a>
   </div>
-</div></header>
+</div>
+  <nav class="quicknav" aria-label="Sections">
+    <a href="#film">Film</a><a href="#project-runway">Project Runway</a><a href="#quixotic">Quixotic</a><a href="#quixotic-lookbook">Lookbook</a><a href="#seeds">SEEDS</a><a href="#bugs">Bugs</a><a href="#archive">Archive</a><a href="#publications">Publications</a><a href="#about">About</a>
+  </nav>
+</header>
 
 <main id="top">
 <div class="hero">
@@ -876,23 +888,6 @@ footer .brand{font-size:2.4rem}
   </div>
 </section>
 
-<div class="about"><div class="about-grid">
-  <img src="img-074.jpg" alt="Naheim Yusuf, creative director and owner of YahSoul, in a dark green striped hooded sleeveless vest with cream ruffle trim against a dark glitter wall" loading="lazy" style="object-position:center 30%">
-  <div class="about-copy">
-    <p class="kicker">About</p>
-    <h2>Naheim Yusuf</h2>
-    <p>Naheim Yusuf is the current creative director and owner of YahSoul, the brand founded by his father Omar Muhammad. Born and raised in Inglewood, California, the LA designer and patternmaker and Project Runway Season 22 designer makes YahSoul by hand in LA — trenches, Raichi pants, Bugs ushanka hats and one-of-one commissions built around a single instruction: free your mind, and YahSoul will follow.</p>
-    <p><strong>Everything shown here is pattern-made, cut and sewn by Naheim Yusuf.</strong> For commissions, styling, collaborations and press, reach the atelier directly.</p>
-    <div class="hero-actions" style="margin-top:1.2rem">
-      <a class="btn solid" href="mailto:Naheim.yusuf@gmail.com">Contact me</a>
-      <a class="btn" href="https://www.instagram.com/nahejm" target="_blank" rel="noopener">Personal Instagram · @nahejm</a>
-      <a class="btn" href="https://www.instagram.com/yahsoul.atelier" target="_blank" rel="noopener">Business Instagram · @yahsoul.atelier</a>
-      <a class="btn" href="https://www.linkedin.com/in/naheim-muhammad-300701204?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-    <p class="sig">YahSoul</p>
-  </div>
-</div></div>
-
 <section class="collection" id="publications">
   <div class="sec-head"><div>
     <p class="kicker">06 · Publications</p><h2>Publications</h2>
@@ -939,6 +934,23 @@ footer .brand{font-size:2.4rem}
     <a class="btn solid" href="https://blackdesigncollective.com/team/naheimmuhammad/" target="_blank" rel="noopener">View profile ↗</a>
   </article>
 </section>
+
+<div class="about" id="about"><div class="about-grid">
+  <img src="img-074.jpg" alt="Naheim Yusuf, creative director and owner of YahSoul, in a dark green striped hooded sleeveless vest with cream ruffle trim against a dark glitter wall" loading="lazy" style="object-position:center 30%">
+  <div class="about-copy">
+    <p class="kicker">About</p>
+    <h2>Naheim Yusuf</h2>
+    <p>Naheim Yusuf is the current creative director and owner of YahSoul, the brand founded by his father Omar Muhammad. Born and raised in Inglewood, California, the LA designer and patternmaker and Project Runway Season 22 designer makes YahSoul by hand in LA — trenches, Raichi pants, Bugs ushanka hats and one-of-one commissions built around a single instruction: free your mind, and YahSoul will follow.</p>
+    <p><strong>Everything shown here is pattern-made, cut and sewn by Naheim Yusuf.</strong> For commissions, styling, collaborations and press, reach the atelier directly.</p>
+    <div class="hero-actions" style="margin-top:1.2rem">
+      <a class="btn solid" href="mailto:Naheim.yusuf@gmail.com">Contact me</a>
+      <a class="btn" href="https://www.instagram.com/nahejm" target="_blank" rel="noopener">Personal Instagram · @nahejm</a>
+      <a class="btn" href="https://www.instagram.com/yahsoul.atelier" target="_blank" rel="noopener">Business Instagram · @yahsoul.atelier</a>
+      <a class="btn" href="https://www.linkedin.com/in/naheim-muhammad-300701204?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="sig">YahSoul</p>
+  </div>
+</div></div>
 </main>
 
 <footer>
@@ -1109,6 +1121,38 @@ footer .brand{font-size:2.4rem}
     film.addEventListener('ended', onFilmChange);
   }
   render();
+})();
+</script>
+<script>
+(function(){
+  var nav = document.querySelector('.quicknav');
+  if (!nav || !('IntersectionObserver' in window)) return;
+  var links = {};
+  Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){
+    links[a.getAttribute('href').slice(1)] = a;
+  });
+  var lastTouch = 0;
+  nav.addEventListener('pointerdown', function(){ lastTouch = Date.now(); }, {passive:true});
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function activate(id){
+    var link = links[id];
+    if (!link || link.classList.contains('active')) return;
+    Array.prototype.forEach.call(nav.querySelectorAll('a.active'), function(a){ a.classList.remove('active'); });
+    link.classList.add('active');
+    // Keep the current chip visible in the rail, unless the reader is
+    // actively swiping/tapping the rail themselves.
+    if (Date.now() - lastTouch > 1200 && nav.offsetParent !== null) {
+      nav.scrollTo({left: link.offsetLeft - nav.clientWidth / 2 + link.clientWidth / 2,
+                    behavior: reduce ? 'auto' : 'smooth'});
+    }
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) activate(e.target.id); });
+  }, {rootMargin: '-35% 0px -55% 0px'});
+  Object.keys(links).forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) io.observe(el);
+  });
 })();
 </script>
 </body>
