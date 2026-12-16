@@ -111,7 +111,7 @@ h2{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6
 .meta p{color:var(--muted);font-size:.9rem;margin:.35rem 0 .45rem}
 .credit-note{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--olive-ink);margin:.15rem 0 .5rem}
 .meta p.credit-note{color:var(--olive-ink);font-size:.76rem;margin:.1rem 0 .5rem}
-.feature-copy p.credit-note,.film-copy p.credit-note{color:var(--olive-ink);margin:.9rem 0 0}
+.feature-copy p.credit-note,.film-credits p.credit-note{color:var(--olive-ink);margin:.9rem 0 0}
 .runway-cap p.credit-note{color:var(--olive-ink);margin:.45rem 0 0}
 .src{display:inline-flex;align-items:center;min-height:32px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-ink);text-decoration:none}
 .src:hover{text-decoration:underline}
@@ -141,14 +141,15 @@ h2{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6
 .incoming .tag{font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--olive-ink)}
 .incoming h3{margin:.5rem 0 .4rem;font-size:1.1rem}
 .incoming p{color:var(--muted);font-size:.9rem;margin:0}
-.film-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:2rem;align-items:center}
-.film-copy{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.8rem}
-.film-copy h3{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(2rem,4vw,3rem);line-height:1;margin:.4rem 0 .7rem}
-.film-copy p{color:var(--muted);margin:0 0 .8rem;max-width:32rem}
-.film-copy .credit{color:var(--ink);font-weight:700}
-.film-player{display:flex;flex-direction:column;gap:.55rem;min-width:0;margin:0}
+.film-layout{max-width:1020px;margin:0 auto}
+.film-player{display:flex;flex-direction:column;min-width:0;margin:0}
 .film-player video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#101208;border:1px solid var(--line);border-radius:4px}
-.film-player figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.2rem 1.2rem}
+.film-credits{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem 2.5rem;align-items:start;padding:1.3rem .1rem 0}
+.film-credits .kicker{margin-bottom:.35rem}
+.film-credits h3{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.02;margin:0 0 .65rem}
+.film-credits p{color:var(--muted);margin:0 0 .45rem;max-width:36rem}
+.film-credits .credit{color:var(--ink);font-weight:700}
+.film-credits-side{display:flex;flex-direction:column;align-items:flex-end;gap:.3rem;text-align:right;padding-top:.4rem}
 .film-hint{color:var(--muted);font-size:.85rem;margin:0}
 .runway-film{margin-bottom:2rem}
 .video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#101208;border-radius:4px;overflow:hidden}
@@ -162,8 +163,7 @@ h2{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6
 .press-card .btn{white-space:nowrap}
 .press-card + .press-card{margin-top:1.4rem}
 @media(max-width:560px){.press-card{padding:1.3rem}}
-@media(max-width:860px){.film-layout{grid-template-columns:1fr;gap:1.2rem}}
-@media(max-width:560px){.film-copy{padding:1.3rem}}
+@media(max-width:860px){.film-credits{grid-template-columns:1fr;gap:.9rem}.film-credits-side{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.2rem 1.2rem;text-align:left;padding-top:0}}
 .about{max-width:1320px;margin:auto;padding:4.5rem 1.1rem 0;scroll-margin-top:76px}
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center;background:var(--bg2);border-radius:6px;padding:1.2rem}
 .about-grid img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:top center;border-radius:4px}
@@ -263,24 +263,25 @@ footer .brand{font-size:2.4rem}
 <section class="collection" id="film" style="padding-top:3rem">
   <div class="sec-head"><div>
     <p class="kicker">Fashion Film</p><h2>Fashion Film</h2>
-    <p class="sec-desc"><strong>Directed and written by Naheim Yusuf.</strong></p>
-  </div><div class="sec-meta"><b>May 15, 2026</b>Director &amp; Writer</div></div>
+  </div><div class="sec-meta"><b>May 15, 2026</b>Bug Ushankas</div></div>
   <div class="film-layout">
-    <div class="film-copy">
-      <p class="kicker">Bug Ushankas</p>
-      <h3>Directed &amp;<br>Written by<br>Naheim Yusuf</h3>
-      <p class="credit">The four Bugs Ushanka variants in motion.</p>
-      <p>Creative direction @nahejm, choreography @only1cubanito7, shot and edited by @CSPRFILMS.</p>
-      <p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p>
-    </div>
     <figure class="film-player">
       <video controls autoplay muted loop playsinline preload="metadata" poster="img-002.jpg" aria-label="Bug Ushankas fashion film — directed and written by Naheim Yusuf">
         <source src="media-1.mp4" type="video/mp4">
         Your browser can't play this video. <a href="https://www.instagram.com/reel/DYXW6mEBDOS/?cnvx=MWd6aHhuMnpvamxoMQ==" target="_blank" rel="noopener">Watch it on Instagram instead.</a>
       </video>
-      <figcaption>
-        <p class="film-hint">Playing muted — tap the speaker for sound.</p>
-        <a class="src" href="https://www.instagram.com/reel/DYXW6mEBDOS/?cnvx=MWd6aHhuMnpvamxoMQ==" target="_blank" rel="noopener">Watch on Instagram ↗</a>
+      <figcaption class="film-credits">
+        <div>
+          <p class="kicker">Bug Ushankas</p>
+          <h3>Directed &amp; Written by Naheim Yusuf</h3>
+          <p class="credit">The four Bugs Ushanka variants in motion.</p>
+          <p>Creative direction @nahejm, choreography @only1cubanito7, shot and edited by @CSPRFILMS.</p>
+          <p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p>
+        </div>
+        <div class="film-credits-side">
+          <p class="film-hint">Playing muted — tap the speaker for sound.</p>
+          <a class="src" href="https://www.instagram.com/reel/DYXW6mEBDOS/?cnvx=MWd6aHhuMnpvamxoMQ==" target="_blank" rel="noopener">Watch on Instagram ↗</a>
+        </div>
       </figcaption>
     </figure>
   </div>
@@ -443,8 +444,8 @@ footer .brand{font-size:2.4rem}
         <div class="meta"><div class="meta-top"><h3>Back</h3></div><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
       </article>
       <article class="card">
-        <button class="ph" type="button" data-title="Look 01 — Prince Vitae Jacket &amp; Prince Straight Legs · Styled" data-date="Quixotic Lookbook" data-detail="Prince Vitae Jacket &amp; Prince Straight Legs. Dark denim fireman-clasp set, styled full-length beside a shirtless model in wide striped pants in a red-curtain doorway. Photography Michael Stocke. Pattern-made, cut and sewn by Naheim Yusuf." aria-label="View Look 01 — Prince Vitae Jacket &amp; Prince Straight Legs · Styled larger">
-          <img src="img-102.jpg" alt="Quixotic Look 01 — Prince Vitae Jacket &amp; Prince Straight Legs, styled full-length beside a shirtless model in wide striped pants in a red-curtain doorway — YahSoul by Naheim Yusuf" loading="lazy">
+        <button class="ph" type="button" data-title="Look 01 — Prince Vitae Jacket &amp; Prince Straight Legs · Styled" data-date="Quixotic Lookbook" data-detail="Prince Vitae Jacket &amp; Prince Straight Legs. Dark denim fireman-clasp set, styled torso/full shot holding out the wrap flap against a red curtain. Photography Michael Stocke. Pattern-made, cut and sewn by Naheim Yusuf." aria-label="View Look 01 — Prince Vitae Jacket &amp; Prince Straight Legs · Styled larger">
+          <img src="img-104.jpg" alt="Quixotic Look 01 — Prince Vitae Jacket &amp; Prince Straight Legs, styled torso/full shot holding out the wrap flap against a red curtain — YahSoul by Naheim Yusuf" loading="lazy">
         </button>
         <div class="meta"><div class="meta-top"><h3>Styled</h3></div><p class="credit-note">Pattern-made, cut and sewn by Naheim Yusuf.</p></div>
       </article>
